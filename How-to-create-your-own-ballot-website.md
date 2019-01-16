@@ -11,7 +11,10 @@ The "current election" post list on the homepage doesn't generate from the categ
   * `Title`: Title that will display in the list of questions
   * `Excerpt`: Short description that will display in the list of questions
   * `Election`: Election date in this format: `2018-11-06`
-  * `Image`: Will be used as a thumbnail on the homepage and hero image on the question page
+  * `Header`: Contains the elements for the image
+    * `overlay_image`: Will be used as the hero image on the question page
+    * `teaser`: Will be used as a thumbnail on the homepage
+    * `overlay_filter`: Defines level of opacity on the hero image
   * `Categories`: Used for the election date to tie questions into elections on the Previous Elections page
   * `Tags`: Use to tie questions together when you click on one of the tags at the bottom of a question page
   * `yes_vote`: Description of what yes means to go in the Yes Means/No Means table (an include)
