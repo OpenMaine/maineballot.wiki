@@ -11,7 +11,7 @@ The "current election" post list on the homepage doesn't generate from the categ
   * `Title`: Title that will display in the list of questions
   * `Excerpt`: Short description that will display in the list of questions
   * `Election`: Election date in this format: `2018-11-06`
-  * `Header`: Contains the elements for the image
+  * `Header`: Contains the elements for the image.  Put all your images in the assets/img folder.  You can create folders for each election, if you find that helpful.
     * `overlay_image`: Will be used as the hero image on the question page
     * `teaser`: Will be used as a thumbnail on the homepage
     * `overlay_filter`: Defines level of opacity on the hero image
