@@ -15,12 +15,12 @@ The "current election" post list on the homepage doesn't generate from the categ
     * `overlay_image`: Will be used as the hero image on the question page
     * `teaser`: Will be used as a thumbnail on the homepage
     * `overlay_filter`: Defines level of opacity on the hero image
-  * `Categories`: Used for the election date to tie questions into elections on the Previous Elections page
+  * `Categories`: Used for the election date to tie questions into elections on the Archive page
   * `Tags`: Use to tie questions together when you click on one of the tags at the bottom of a question page
   * `yes_vote`: Description of what yes means to go in the Yes Means/No Means table (an include)
   * `no_vote`: Description of what no means to go in the Yes Means/No Means table (an include)
   * `Last modified date`: Displays as the modification date
-* The category is used for the election date to tie questions into election on the Previous Elections page.
+* The category is used for the election date to tie questions into election on the Archive page.
 * Tags are used to tie questions together when you click on one of the tags.
 * The remaining sections are filled out within the page body.
   * The results: Only needed for elections that are complete
