@@ -1,6 +1,6 @@
 This page will describe how to update a fork of this repository to create your own ballot website for you state.
 
-1. Fork the repository. Don't know how? [Learn how to fork a repository.](https://help.github.com/articles/fork-a-repo/)
+1. Clone the repository. Don't know how? [Learn how to fork a repository.](https://help.github.com/articles/fork-a-repo/)
 1. Set the date of the current election.
 The "current election" post list on the homepage doesn't generate from the categories, as does the previous elections list. It generates from the `current_election` key in the `_data` folder. You need to keep that up to date in order to generate posts with the same date. And those posts need to have the properly formatted front matter date (e.g., `2018-11-06`). 
 1. Create posts for each election question by copying one of the posts in the Maine Ballot site.
