@@ -1,4 +1,4 @@
-The following instructions help with identifying local town or city websites listed on the Maine.gov website
+The following instructions help with identifying local town or city websites listed on the Maine.gov website. Source page to list towns by county, https://www.maine.gov/local/
 
 ### The current list as of 8 May 2020
 <details>
