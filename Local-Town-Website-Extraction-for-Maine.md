@@ -530,7 +530,7 @@ Download the Maine State websites that are listed in the text file using the com
 
 The command utilizes wget available in Unix style command lines. The specific options:
 1. `-i TownsMaine.txt` : Uses the input file created above to identify the websites to download
-2. `--wait=15 --random-wait` : Waits 15 seconds with a random seed to jiggle the time frame from 0.5 to 1.5 times the wait time. This was chosen to avoid overloading the web service. Total download time can range from 64 to 193 minutes (approx. 1 to 3.25 hours).
+2. `--wait=15 --random-wait` : Waits 15 seconds with a random seed to jiggle the time frame from 0.5 to 1.5 times the wait time. This was chosen to avoid overloading the web service. Total download time can range from 64 to 193 minutes (approx. 1 to 3.25 hours). Running this command fully using this wait time seed, I had a total wall clock time of 2hrs 28min (20 min longer than running 15 sec wait time without the jiggle).
 
 Once the wget command finishes utlize a perl script similar to the below:
 
