@@ -6,7 +6,7 @@ How to clone and customize this site for your own needs.
 - [Creating and working with branches on the command line with git](/Creating-and-working-with-branches-on-the-command-line-with-git)
 
 ## Working with local elections content
-- [Content management for local elections](/Content-management-for-local-elections)
+- [Content management for local elections](/OpenMaine/maineballot/wiki/Content-management-for-local-elections)
 - [Local town website extraction for Maine](/Local-town-website-extraction-for-Maine)
 
 
