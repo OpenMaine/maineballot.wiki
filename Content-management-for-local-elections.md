@@ -23,3 +23,42 @@ election: November 2019 Election
 Customize the front matter to the election details and the name of the respective data file.
 3. Make sure the markdown file contains the include that will render the `csv` data. Add it to the markdown file in this format: `{% include local-election-data.html %}`
 4. Be consistent in the way you name the files. The current convention for the markdown filename looks like this: `local-2019-11.md`. The current convention for data files looks like this: `local-2019-11.csv`.
+
+## Local election data file markup
+The following code generates your local elections table from your `csv` file. It is located in the file `local-election-data.html` in the `_includes` directory.
+
+Adding the include to a markdown file, with properly formatted front matter (see 👆) will render the data on the page.
+
+The include also contains the markup that supports the in-page search.
+
+```
+<input id="town-search" type="text" placeholder="Search for town..." />
+
+<table>
+    <thead>
+        <tr>
+        <th>County</th>
+        <th>City or town</th>
+        <th>Election website</th>
+        <th>{{ page.ballot_description }}</th>
+        </tr>
+    </thead>
+    <tbody>  
+    {% for local in site.data.local_elections[page.datafile] %}
+      <tr>
+        <td>{{ local.county }}</td>
+        <td>{{ local.city }}</td>
+        <td>
+          {% if local.website %}
+              <a href="{{ local.website }}">
+                  {{ local.county }}{{ local.city }} {{ local.type }} website
+              </a>
+          {% endif %}
+        </td>
+        <td>{{ local.ballot }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+</table>
+```
+
