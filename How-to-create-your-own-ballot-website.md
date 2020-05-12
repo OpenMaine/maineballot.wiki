@@ -35,4 +35,6 @@ The "current election" post list on the homepage doesn't generate from the categ
   * Image credit: If the image requires attribution, include this section to give credit
   * References: List of references.  Start each reference with `[^1]:` and put links in the content above as `[^1]` to create hyperlinked footnotes.
 
+[Review our documentation on content management for local elections](https://github.com/OpenMaine/maineballot/wiki/Content-management-for-local-elections).
+
 When you're done, send us an email at [maineballot@gmail.com](mailto:maineballot@gmail.com) and we'll add a link to your site!
