@@ -21,7 +21,9 @@ election: November 2019 Election
 ---
 ```
 Customize the front matter to the election details and the name of the respective data file.
+
 3. Make sure the markdown file contains the include that will render the `csv` data. Add it to the markdown file in this format: `{% include local-election-data.html %}`
+
 4. Be consistent in the way you name the files. The current convention for the markdown filename looks like this: `local-2019-11.md`. The current convention for data files looks like this: `local-2019-11.csv`.
 
 When you add a local elections markdown file to the collection, it will automatically show up [in the elections archive](https://maineballot.org/archive/). This happens via the following markup in the `archive.html` in the root of the repository:
