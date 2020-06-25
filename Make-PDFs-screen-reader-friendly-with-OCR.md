@@ -11,7 +11,7 @@
 
 ## Purpose
 
-When you're lucky enough to find a town or city that has their sample ballot published, it may still be missing the text layer (OCR) that makes it accessible to tools like screen readers. You can easily convert such PDFs (or raw JPG, PNG, or TIFF images) to an accessible format with some command-line tools.
+When you're lucky enough to find a town or city that has their sample ballot published, it may still be missing the text layer (OCR) that makes it accessible to tools like screen readers. You can easily convert such PDFs (or raw JPG, PNG, or TIFF images) to an accessible format with some free command-line tools.
 
 ## Pre-Requisites
 
