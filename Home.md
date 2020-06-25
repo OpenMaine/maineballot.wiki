@@ -9,4 +9,5 @@ How to clone and customize this site for your own needs.
 - [Content management for local elections](/OpenMaine/maineballot/wiki/Content-management-for-local-elections)
 - [Local town website extraction for Maine](/OpenMaine/maineballot/wiki//Local-town-website-extraction-for-Maine)
 
-
+## Working with Sample Ballots
+- [Make PDFs screen-reader friendly with OCR](/OpenMaine/maineballot/wiki/Make-PDFs-screen-reader-friendly-with-OCR)
