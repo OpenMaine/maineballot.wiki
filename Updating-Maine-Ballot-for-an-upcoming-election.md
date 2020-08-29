@@ -29,4 +29,4 @@ Review the links for each locality starting with towns that have had content for
   * Look for information about whether there is a drop box for absentee ballots.  Put as much detail about where to find the drop box as you can find in the drop box column.
   * Add a "Yes" to the reviewed column, so we know it has been reviewed for the election.
 
-After a bunch of localities have been reviewed, copy the appropriate columns into the local.csv file in the data folder and create a Pull Request to update the site.
+After a bunch of localities have been reviewed, copy the appropriate columns into the local.csv file (but keep the column headers in the csv - the page uses these exact labels in the logic to display the table ) in the data folder and create a Pull Request to update the site.
