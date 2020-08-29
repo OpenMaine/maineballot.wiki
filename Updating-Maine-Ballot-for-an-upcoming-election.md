@@ -1,17 +1,17 @@
 The following things need to be done to update Maine Ballot for each upcoming election.
 
 ## Right after the previous election
-* Change the text on the homepage to indicate that the last election was the date instead of the next election is the date.
+* Change the text on the homepage to from "the next election date is:" to "the last election was:" 
 * Add results for any statewide ballot questions.
 
 ## About two months before the next election
-* Update the date in the elections.yml file in the _data folder to the next election date and indicate on the homepage that the date is for the next not last election.
-* If there are no statewide questions yet, put text in that section indicating "There aren't currently any statewide ballot questions on the [election month] ballot.".
+* Update the date in the elections.yml file in the _data folder to the next election date. On the homepage, change the text from "the last election was" to "the next election is" and change to the next election date.
+* If there are no statewide questions yet, put text in that section indicating "There aren't currently any statewide ballot questions on the [election month] ballot."
 * Archive local elections page using these [instructions](https://github.com/OpenMaine/maineballot/wiki/Content-management-for-local-elections#archiving-local-elections).
 * Check the Secretary of State's office for statewide ballot questions for the upcoming election. https://www.maine.gov/sos/cec/elec/upcoming/index.html
 * If there aren't any yet, check Ballotpedia to see if they know of any upcoming questions. https://ballotpedia.org/Maine_2020_ballot_measures
 
-## Once the statewide ballot questions are avaialable
+## Once the statewide ballot questions are available
 * Create a GitHub issue using the ballot question content template and fill out the sections. Get at least two other people to review the content. https://github.com/OpenMaine/maineballot/issues/new/choose
 * In the _posts folder copy one of the old question markdown file for each question and rename it using this format: 2020-11-03-Q1_RankedChoiceVoting.md
 * Fill in all the sections from the content in the GitHub issue for the question.
