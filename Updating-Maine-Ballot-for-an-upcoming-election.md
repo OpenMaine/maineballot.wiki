@@ -6,7 +6,7 @@ The following things need to be done to update Maine Ballot for each upcoming el
 
 ## About two months before the next election
 * Update the date in the elections.yml file in the _data folder to the next election date and indicate on the homepage that the date is for the next not last election.
-* If there are no statewide questions yet, but text in that section indicating "There aren't currently any statewide ballot questions on the [election month] ballot.".
+* If there are no statewide questions yet, put text in that section indicating "There aren't currently any statewide ballot questions on the [election month] ballot.".
 * Archive local elections page using these [instructions](https://github.com/OpenMaine/maineballot/wiki/Content-management-for-local-elections#archiving-local-elections).
 * Check the Secretary of State's office for statewide ballot questions for the upcoming election. https://www.maine.gov/sos/cec/elec/upcoming/index.html
 * If there aren't any yet, check Ballotpedia to see if they know of any upcoming questions. https://ballotpedia.org/Maine_2020_ballot_measures
