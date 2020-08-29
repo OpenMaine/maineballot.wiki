@@ -2,7 +2,7 @@
 We know from the Center for Civic Design's [epic journey of American voters](https://civicdesign.org/the-epic-journey-of-american-voters/) that voters start learning about the election by finding out what is on their ballot. But when they get that ballot, voters often don't have enough information to make educated decisions about how to vote. Ballot questions are often convoluted, and it isn't easy to find unbiased, concise information about what voting yes or no on the question actually means. It's also difficult to find information about local candidates, and voters sometimes end up in a situation where they have no idea which of two unknown candidates to pick on their ballot. There are plenty of resources for nationwide elections, but it's difficult to find similar resources for state and local questions and candidates. OpenMaine wants to fill that gap for Maine's elections.
 
 ## Our Vision
-To be an unbiased place where Maine voters can go to find out what's going to be on their ballot and enough information to make an education decision about how to vote on ballot questions and be able to choose between candidates on local ballots.
+To be an unbiased place where Maine voters can go to find out what's going to be on their ballot and enough information to make an educated decision about how to vote on ballot questions and be able to choose between candidates on local ballots.
 
 ## Key Scenarios
 * A Maine voter wants to know what will be on the ballot when they get to their polling place, so they can do research before they go to vote.
