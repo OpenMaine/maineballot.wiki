@@ -1,7 +1,7 @@
 The following things need to be done to update Maine Ballot for each upcoming election.
 
 ## Right after the previous election
-* Change the text on the homepage to from "the next election date is:" to "the last election was:" 
+* Change the text on the homepage from `the next election date is:` to `the last election was:` 
 * Add results for any statewide ballot questions.
 
 ## About two months before the next election
