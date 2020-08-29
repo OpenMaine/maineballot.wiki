@@ -1,3 +1,6 @@
+## Updating Maine Ballot for each election
+- [How to update Maine Ballot for an upcoming election](https://github.com/OpenMaine/maineballot/wiki/Updating-Maine-Ballot-for-an-upcoming-election)
+
 ## Creating your own ballot site
 How to clone and customize this site for your own needs.
 - [How to create your own ballot site](/OpenMaine/maineballot/wiki//How-to-create-your-own-ballot-website)
