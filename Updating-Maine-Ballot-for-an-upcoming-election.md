@@ -2,7 +2,7 @@ The following things need to be done to update Maine Ballot for each upcoming el
 
 ## Right after the previous election
 * Change the text on the homepage from `the next election date is:` to `the last election was:` 
-* Add results for any statewide ballot questions.
+* Add results for any statewide ballot questions as a results section at the top of the question page and in the front matter tags for the question page.
 
 ## About two months before the next election
 * Update the date in the `elections.yml` file in the `_data` folder to the next election date. On the homepage, change the text from `the last election was` to `the next election is` and change to the next election date.
