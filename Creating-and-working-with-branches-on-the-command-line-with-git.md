@@ -1,6 +1,6 @@
 These notes were created for Chris because he seems to keep forgetting how to work with git on the linux command line.
 
-# Update the master branch
+# Update the main branch
 
 `git checkout main`
 
