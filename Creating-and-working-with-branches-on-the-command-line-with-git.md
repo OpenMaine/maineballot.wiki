@@ -2,9 +2,9 @@ These notes were created for Chris because he seems to keep forgetting how to wo
 
 # Update the master branch
 
-`git checkout master`
+`git checkout main`
 
-`git pull origin master`
+`git pull origin main`
 
 # Create the branch
 
